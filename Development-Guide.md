@@ -7,3 +7,5 @@
 - Git 브랜치 규칙
 - PR 규칙
 
+### git clone 부분부터 자세하게 적기(누구든 git clone 해서 바로 사용 가능하도록 만들기 위함)
+참고할 오픈소스 내용: https://docs.dmoj.ca/#/
