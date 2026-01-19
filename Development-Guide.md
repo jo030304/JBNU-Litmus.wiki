@@ -9,3 +9,14 @@
 
 ### git clone 부분부터 자세하게 적기(누구든 git clone 해서 바로 사용 가능하도록 만들기 위함)
 참고할 오픈소스 내용: https://docs.dmoj.ca/#/
+
+---
+
+# 개발자 가이드
+
+## 1. Litmus 개발 시작을 위한 준비 과정(Fork 기반)
+### (0) 사전 조건
+
+- GitHub 계정
+- Git 설치 (git --version으로 확인)
+- 메인 레포 주소:  https://github.com/alps-jbnu/JBNU-Litmus
