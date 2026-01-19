@@ -82,7 +82,6 @@ git push origin main
 ```bash
 git checkout -b jeong-gu/feature-about
 ```
-- #### feature 외에도 필요에 따라 fix, refactor 등의 접두어를 사용할 수 있습니다.
 
 ### (2) 개발 및 커밋
 기능 구현 또는 수정 작업을 진행한 후, 변경 사항을 커밋합니다.
@@ -103,4 +102,44 @@ git commit -m "feat: xxx"
    - `test`: 테스트 추가 또는 수정
    - `perf`: 성능 개선
    - `chore`: 빌드 프로세스 또는 보조 도구 변경
+```
+
+### (3) 내 Fork로 push
+작업이 완료되면, 생성한 feature 브랜치를 **내 fork 저장소(origin)**로 push합니다.
+```bash
+git push -u origin <githubID>/feature-기능명
+```
+예시:
+```bash
+git push -u origin jeong-gu/feature-about
+```
+
+### (4) Pull Request(PR) 생성
+PUll Request는 **GitHub 웹 페이지**에서 생성합니다.
+PR 생성 시 설정은 다음과 같습니다.
+- **Base repository(변경사항을 최종적으로 합칠 대상 저장소)**: upstream 레포 (메인 레포)
+- **Base branch(변경사항이 들어갈 대상 브랜치)**: develop(**PR시 반드시 develop으로** 보내야합니다. main 브랜치 X)
+- **Compare repository(내가 작업한 코드가 있는 저장소)**: 내 fork 레포
+- **Compare branch(내가 실제로 작업한 브랜치)**: <githubID>/feature-기능명
+해당 PR은 승인자 1명 이상의 승인이 있어야 merge 가능합니다. 승인은 관리자 권한을 가진 사람이 진행합니다.
+
+### (5) (PR 이후) 내 Fork의 main 최신화
+PR이 merge 되었거나, 다음 작업을 시작하기 전에는 내 fork의 main 브랜치를 메인 레포 기준으로 다시 맞춥니다.
+```bash
+git fetch upstream
+git checkout main
+git merge upstream/develop
+git push origin main
+```
+
+이 과정을 통해:
+- 내 fork
+- 내 로컬 main
+을 항상 메인 레포의 최신 develop 상태로 유지할 수 있습니다.(매번 동기화)
+
+#### 요약 흐름
+```text
+동기화 → feature 브랜치 생성 → 개발 → 커밋
+→ 내 fork로 push → PR 생성 → 승인/merge
+→ main 최신화
 ```
