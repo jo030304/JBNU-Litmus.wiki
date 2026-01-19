@@ -72,3 +72,35 @@ git push origin main
 
 ### (1) 기능 브랜치 생성
 작업을 시작하기 전, 최신 상태로 동기화한 뒤 아래 규칙에 따라 feature 브랜치를 생성합니다.
+- 브랜치 생성 기준: main
+- 브랜치 이름 규칙
+```bash
+<githubID>/feature-기능명
+```
+
+예시:
+```bash
+git checkout -b jeong-gu/feature-about
+```
+- #### feature 외에도 필요에 따라 fix, refactor 등의 접두어를 사용할 수 있습니다.
+
+### (2) 개발 및 커밋
+기능 구현 또는 수정 작업을 진행한 후, 변경 사항을 커밋합니다.
+```bash
+git add .
+git commit -m "feat: xxx"
+```
+- 커밋 메시지는 변경 내용을 명확히 드러내도록 작성합니다.
+- 한 기능 단위로 커밋하는 것을 권장합니다.
+
+- 카테고리:
+```text
+   - `feat`: 새로운 기능 추가
+   - `fix`: 버그 수정
+   - `docs`: 문서 변경
+   - `style`: 코드 스타일 변경 (포맷팅, 들여쓰기 등)
+   - `refactor`: 코드 리팩토링
+   - `test`: 테스트 추가 또는 수정
+   - `perf`: 성능 개선
+   - `chore`: 빌드 프로세스 또는 보조 도구 변경
+```
