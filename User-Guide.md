@@ -1,11 +1,11 @@
 # Litmus 사용자 설명서 (학생용)
 
 ## 목차
-- 회원가입 / 로그인
-- 과제 / 대회 확인 및 참가
-- 문제 확인 및 풀이
-- 제출 및 결과 확인
-- 서비스 정보
+1. 회원가입 / 로그인
+2. 과제 / 대회 확인 및 참가
+3. 문제 확인 및 풀이
+4. 제출 및 결과 확인
+5. 서비스 정보
 
 ---
 
@@ -33,10 +33,10 @@ Litmus 서비스는 JEduTools와 연동되어 있습니다.
 ### (2) 로그인
 두 가지 방법으로 로그인할 수 있습니다.
 
-- 1. **기본 로그인**
+- **1. 기본 로그인**
   - Litmus 가입 시 설정했던 ID와 PW를 입력하여 로그인합니다.
 
-- 2. **JEduTools 통합 로그인**
+- **2. JEduTools 통합 로그인**
   - JEduTools 계정을 통해 통합 로그인합니다.
 
 <img width="860" height="501" alt="image" src="https://github.com/user-attachments/assets/04ca8000-3b5d-40b3-ae51-4749d6148b33" />
@@ -158,17 +158,17 @@ Litmus 서비스는 JEduTools와 연동되어 있습니다.
 ---
 
 ## 5. 서비스 정보
+<img width="861" height="370" alt="image" src="https://github.com/user-attachments/assets/7ae874e6-37d3-43ee-8e71-b97f5141b197" />
 
-Litmus는 **DMOJ 오픈소스**를 기반으로 개발되었으며,  
-**ALPS의 LITMUS 팀**에서 관리합니다.
+Litmus는 **DMOJ 오픈소스**를 기반으로 개발되었으며,
+[ALPS](https://sites.google.com/view/jbnu-alps)의 [LITMUS](https://github.com/alps-jbnu) 팀에서 관리합니다.
 
-해당 프로젝트는 **AGPL-3.0 License** 하에 배포됩니다.  
-GitHub 주소는 [여기](https://github.com/dameun2224/Litmus)를 클릭해주세요.
+해당 프로젝트는 **AGPL-3.0 License** 하에 배포됩니다. GitHub 주소는 [여기](https://github.com/dameun2224/Litmus)를 클릭해주세요.
 
-더 자세한 내용은 [ABOUT 탭](https://litmus.jbnu.ac.kr/about/)을 참고해주세요.
+더 자세한 내용은 [ABOUT탭](https://litmus.jbnu.ac.kr/about/)을 참고해주세요.
 
 ---
 
 문의사항은 아래 연락처로 문의해 주세요.
 
-**ALPS** | Email: litmus@jbnu.ac.kr
+**ALPS** | Email: (litmus@jbnu.ac.kr)
